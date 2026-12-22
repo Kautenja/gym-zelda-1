@@ -6,6 +6,10 @@
 [![Stable][pypi-status]][pypi-home]
 [![Format][pypi-format]][pypi-home]
 [![License][pypi-license]](LICENSE)
+[![DOI][zenodo-badge]][zenodo]
+
+[zenodo-badge]: https://zenodo.org/badge/DOI/10.5281/zenodo.25517500.svg
+[zenodo]: https://doi.org/10.5281/zenodo.25517500
 
 [build-status]: https://github.com/Kautenja/gym-zelda-1/actions/workflows/ci.yml/badge.svg?branch=master
 [ci-server]: https://github.com/Kautenja/gym-zelda-1/actions/workflows/ci.yml
@@ -196,6 +200,9 @@ Releases should follow the current GitHub Actions flow:
 
 Please cite `gym-zelda-1` if you use it in your research.
 
+Download [CITATION.bib](CITATION.bib) or use [CITATION.cff](CITATION.cff)
+for machine-readable metadata.
+
 ```tex
 @misc{gym-zelda-1,
   author = {Christian Kauten},
@@ -205,6 +212,9 @@ Please cite `gym-zelda-1` if you use it in your research.
   year = {2019},
 }
 ```
+
+The [Zenodo software archive][zenodo] links all releases under one DOI.
+For reproducibility, record the version or commit you used.
 
 ## References
 
