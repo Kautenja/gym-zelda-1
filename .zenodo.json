@@ -1,0 +1,21 @@
+{
+  "title": "The Legend of Zelda for Gymnasium",
+  "upload_type": "software",
+  "description": "A Gymnasium environment for The Legend of Zelda on the NES exposes controller inputs, screen observations, and game state from RAM through nes-py. The repository license limits use to educational purposes. No rights to third-party game content are granted.",
+  "creators": [
+    {
+      "name": "Kauten, Christian",
+      "affiliation": "Arhythmetic Units",
+      "orcid": "0000-0002-5703-4696"
+    }
+  ],
+  "license": "other-closed",
+  "keywords": [
+    "The Legend of Zelda",
+    "Nintendo Entertainment System",
+    "reinforcement learning",
+    "Gymnasium",
+    "Python"
+  ],
+  "language": "eng"
+}

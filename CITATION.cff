@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the original 2019 software citation below and identify the
+  version or commit used in your research.
+type: software
+title: "The Legend of Zelda for Gymnasium"
+abstract: >-
+  A Gymnasium environment for The Legend of Zelda on the NES exposes controller inputs, screen observations, and game state from RAM through nes-py.
+authors:
+  - family-names: Kauten
+    given-names: Christian
+    affiliation: Arhythmetic Units
+    orcid: "https://orcid.org/0000-0002-5703-4696"
+repository-code: "https://github.com/Kautenja/gym-zelda-1"
+version: "0.3.0"
+date-released: "2026-05-18"
+license-url: "https://github.com/Kautenja/gym-zelda-1/blob/master/LICENSE"
+keywords:
+  - The Legend of Zelda
+  - Nintendo Entertainment System
+  - reinforcement learning
+  - Gymnasium
+  - Python
+preferred-citation:
+  type: software
+  title: "The Legend of Zelda for Gymnasium"
+  authors:
+    - family-names: Kauten
+      given-names: Christian
+      affiliation: Arhythmetic Units
+      orcid: "https://orcid.org/0000-0002-5703-4696"
+  publisher:
+    name: GitHub
+  year: 2019
+  url: "https://github.com/Kautenja/gym-zelda-1"
